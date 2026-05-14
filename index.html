@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Drinks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { 
+      font-family: 'Segoe UI', Arial, sans-serif; 
+      background: #f2fbf9; 
+      color: #262626; 
+      margin: 0; 
+      padding: 0;
+    }
+    header { 
+      background: linear-gradient(90deg, #febb2a 40%, #33c7b6 100%); 
+      color: #fff; 
+      padding: 2rem 1rem 1rem 1rem;
+      text-align: center;
+    }
+    header img {
+      width: 80px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      background: #fff;
+      padding: 0.4rem;
+    }
+    h1 { margin-bottom: 0.3em;}
+    .tagline { font-size: 1.2em; opacity: 0.8;}
+    nav {
+      background: #ffeee1;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 0.5rem 0;
+      font-weight: bold;
+    }
+    nav a { 
+      color: #eb9540; 
+      text-decoration: none;
+      padding: 0.2em 0.5em;
+      border-radius: 5px;
+      transition: background 0.2s;
+    }
+    nav a:hover {
+      background: #ffdfba;
+    }
+    section { 
+      max-width: 900px; 
+      margin: 2rem auto; 
+      padding: 1rem;
+    }
+    .location-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .address {
+      background: #fffbe7;
+      border-radius: 8px;
+      padding: 1em 2em;
+      box-shadow: 0 2px 8px #f0f1f6;
+      min-width: 220px;
+      font-size: 1.1em;
+    }
+    .map {
+      min-width: 300px;
+      flex: 1 1 320px;
+      max-width: 380px;
+    }
+    .contact-info {
+      text-align:center; 
+      padding: 1em 0 0.5em 0;
+    }
+    .contact-info a { 
+      color: #33c7b6; 
+      margin: 0 0.6em;
+      text-decoration: none;
+    }
+    .contact-info a:hover { 
+      text-decoration: underline;
+    }
+    @media (max-width: 700px) {
+      .location-block { flex-direction: column; align-items: stretch; }
+      .map { max-width: 100%; min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://img.icons8.com/color/96/000000/cocktail.png" alt="Happy Drinks Logo"/>
+    <h1>Happy Drinks</h1>
+    <div class="tagline">Sip, Smile, Repeat!</div>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#location">Find Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to <b>Happy Drinks</b>! We’re all about spreading smiles, one refreshing drink at a time.<br>
+      Our menu features colorful mocktails, zesty lemonades, and signature smoothies to brighten up any day.<br><br>
+      Whether you’re hanging out with friends or need a happy pick-me-up, we’re here for you. Come visit us and discover your new favorite sip!
+    </p>
+  </section>
+  <section id="location">
+    <h2>Where to Find Us</h2>
+    <div class="location-block">
+      <div class="address">
+        <strong>Happy Drinks</strong><br>
+        29 Montrose Crescent<br>
+        Huntington<br>
+        Hamilton 3210<br>
+        New Zealand
+      </div>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps?q=29+Montrose+Crescent,+Huntington,+Hamilton,+New+Zealand&output=embed"
+          width="100%" height="230" style="border:0;border-radius:8px;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Our Location"></iframe>
+      </div>
+    </div>
+    <div style="text-align:center;font-size:.97em;color:#666;margin-top:.8em;">Easy parking & outdoor seating available!</div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <div>
+        <b>Email:</b> <a href="mailto:info@happydrinks.com">info@happydrinks.com</a>
+      </div>
+      <div>
+        <b>Instagram:</b> <a href="https://instagram.com/happydrinks" target="_blank">@happydrinks</a>
+      </div>
+      <div>
+        <b>Phone:</b> (555) 123-4567
+      </div>
+    </div>
+    <div style="text-align:center">
+      <span style="font-size:.93em; color:#aaa;">Business hours: Mon–Sat 10:00–20:00</span>
+    </div>
+  </section>
+  <footer style="text-align:center; color:#ccc; padding:1.5em 1em 1em 1em;">
+    &copy; 2026 Happy Drinks &mdash; All smiles reserved.
+  </footer>
+</body>
+</html>
